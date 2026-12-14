@@ -1,0 +1,114 @@
+{
+  "generated_at": "2026-12-14T07:17:57.970707+00:00",
+  "owner": "Maady012",
+  "projects": [
+    {
+      "name": "kick-nuvio-addon",
+      "category": "Streaming & Media",
+      "repo_url": "https://github.com/Maady012/kick-nuvio-addon",
+      "status": "running",
+      "workflow": "Sync Kick VODs to YouTube",
+      "event": "workflow_dispatch",
+      "last_run": "2026-12-14T07:06:26Z",
+      "duration": null,
+      "run_url": "https://github.com/Maady012/kick-nuvio-addon/actions/runs/49232423454",
+      "error": null
+    },
+    {
+      "name": "nuvio-catalog-addon",
+      "category": "Streaming & Media",
+      "repo_url": "https://github.com/Maady012/nuvio-catalog-addon",
+      "status": "passing",
+      "workflow": "Daily TMDB Sync",
+      "event": "schedule",
+      "last_run": "2026-12-14T03:35:20Z",
+      "duration": "40s",
+      "run_url": "https://github.com/Maady012/nuvio-catalog-addon/actions/runs/49206362000",
+      "error": null
+    },
+    {
+      "name": "torrentx-nuvio-addon",
+      "category": "Streaming & Media",
+      "repo_url": "https://github.com/Maady012/torrentx-nuvio-addon",
+      "status": "failing",
+      "workflow": "CI",
+      "event": "push",
+      "last_run": "2026-12-13T03:57:21Z",
+      "duration": "1m 3s",
+      "run_url": "https://github.com/Maady012/torrentx-nuvio-addon/actions/runs/49064134889",
+      "error": "verify (macos-latest, 22): Run npm run check"
+    },
+    {
+      "name": "MaddyFusion",
+      "category": "Streaming & Media",
+      "repo_url": "https://github.com/Maady012/MaddyFusion",
+      "status": "passing",
+      "workflow": "Keep-Alive Ping (Zero Cold Starts)",
+      "event": "schedule",
+      "last_run": "2026-12-14T04:48:16Z",
+      "duration": "19s",
+      "run_url": "https://github.com/Maady012/MaddyFusion/actions/runs/49214838362",
+      "error": null
+    },
+    {
+      "name": "maddytvboom",
+      "category": "Streaming & Media",
+      "repo_url": "https://github.com/Maady012/maddytvboom",
+      "status": "passing",
+      "workflow": "Auto Update Maddy TV Boom Playlist",
+      "event": "schedule",
+      "last_run": "2026-12-14T00:24:41Z",
+      "duration": "2m 37s",
+      "run_url": "https://github.com/Maady012/maddytvboom/actions/runs/49184818364",
+      "error": null
+    },
+    {
+      "name": "maddytv-iptv",
+      "category": "Streaming & Media",
+      "repo_url": "https://github.com/Maady012/maddytv-iptv",
+      "status": "failing",
+      "workflow": ".github/workflows/update.yml",
+      "event": "push",
+      "last_run": "2026-11-25T13:12:27Z",
+      "duration": "0s",
+      "run_url": "https://github.com/Maady012/maddytv-iptv/actions/runs/45621219133",
+      "error": "Workflow failed (check logs)"
+    },
+    {
+      "name": "tamilmv-bot",
+      "category": "Bots",
+      "repo_url": "https://github.com/Maady012/tamilmv-bot",
+      "status": "passing",
+      "workflow": "1TamilMV Live Notifier",
+      "event": "schedule",
+      "last_run": "2026-12-14T01:39:36Z",
+      "duration": "5h 30m",
+      "run_url": "https://github.com/Maady012/tamilmv-bot/actions/runs/49193159874",
+      "error": null
+    },
+    {
+      "name": "kick-tg-bot",
+      "category": "Bots",
+      "repo_url": "https://github.com/Maady012/kick-tg-bot",
+      "status": "passing",
+      "workflow": "Kick to Telegram",
+      "event": "workflow_dispatch",
+      "last_run": "2026-12-12T01:04:08Z",
+      "duration": "23m 54s",
+      "run_url": "https://github.com/Maady012/kick-tg-bot/actions/runs/48910286318",
+      "error": null
+    },
+    {
+      "name": "ankergames-discord-bot",
+      "category": "Bots",
+      "repo_url": "https://github.com/Maady012/ankergames-discord-bot",
+      "status": "error",
+      "workflow": null,
+      "event": null,
+      "last_run": null,
+      "duration": null,
+      "run_url": null,
+      "error": "HTTP 404: Not Found"
+    }
+  ]
+}

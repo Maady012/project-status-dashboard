@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T07:17:57.970707+00:00",
+  "generated_at": "2026-12-14T07:18:27.271599+00:00",
   "owner": "Maady012",
   "projects": [
     {
@@ -30,13 +30,13 @@
       "name": "torrentx-nuvio-addon",
       "category": "Streaming & Media",
       "repo_url": "https://github.com/Maady012/torrentx-nuvio-addon",
-      "status": "failing",
-      "workflow": "CI",
-      "event": "push",
-      "last_run": "2026-12-13T03:57:21Z",
-      "duration": "1m 3s",
-      "run_url": "https://github.com/Maady012/torrentx-nuvio-addon/actions/runs/49064134889",
-      "error": "verify (macos-latest, 22): Run npm run check"
+      "status": "error",
+      "workflow": null,
+      "event": null,
+      "last_run": null,
+      "duration": null,
+      "run_url": null,
+      "error": "HTTP 404: Not Found"
     },
     {
       "name": "MaddyFusion",
@@ -90,13 +90,13 @@
       "name": "kick-tg-bot",
       "category": "Bots",
       "repo_url": "https://github.com/Maady012/kick-tg-bot",
-      "status": "passing",
-      "workflow": "Kick to Telegram",
-      "event": "workflow_dispatch",
-      "last_run": "2026-12-12T01:04:08Z",
-      "duration": "23m 54s",
-      "run_url": "https://github.com/Maady012/kick-tg-bot/actions/runs/48910286318",
-      "error": null
+      "status": "error",
+      "workflow": null,
+      "event": null,
+      "last_run": null,
+      "duration": null,
+      "run_url": null,
+      "error": "HTTP 404: Not Found"
     },
     {
       "name": "ankergames-discord-bot",

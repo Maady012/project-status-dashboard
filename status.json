@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:14:15.489194+00:00",
+  "generated_at": "2026-12-16T11:48:34.899198+00:00",
   "owner": "Maady012",
   "projects": [
     {
@@ -8,10 +8,10 @@
       "repo_url": "https://github.com/Maady012/kick-nuvio-addon",
       "status": "passing",
       "workflow": "Sync Kick VODs to YouTube",
-      "event": "workflow_dispatch",
-      "last_run": "2026-12-15T01:46:45Z",
-      "duration": "14m 37s",
-      "run_url": "https://github.com/Maady012/kick-nuvio-addon/actions/runs/49441161291",
+      "event": "schedule",
+      "last_run": "2026-12-16T09:32:56Z",
+      "duration": "12m 20s",
+      "run_url": "https://github.com/Maady012/kick-nuvio-addon/actions/runs/49765016925",
       "error": null
     },
     {
@@ -21,9 +21,9 @@
       "status": "passing",
       "workflow": "Keep Render Awake",
       "event": "schedule",
-      "last_run": "2026-12-15T13:19:15Z",
-      "duration": "32s",
-      "run_url": "https://github.com/Maady012/nuvio-catalog-addon/actions/runs/49549405187",
+      "last_run": "2026-12-16T06:39:20Z",
+      "duration": "22s",
+      "run_url": "https://github.com/Maady012/nuvio-catalog-addon/actions/runs/49736743165",
       "error": null
     },
     {
@@ -42,13 +42,13 @@
       "name": "MaddyFusion",
       "category": "Streaming & Media",
       "repo_url": "https://github.com/Maady012/MaddyFusion",
-      "status": "passing",
+      "status": "failing",
       "workflow": "Keep-Alive Ping (Zero Cold Starts)",
       "event": "schedule",
-      "last_run": "2026-12-15T15:47:25Z",
-      "duration": "18s",
-      "run_url": "https://github.com/Maady012/MaddyFusion/actions/runs/49580533979",
-      "error": null
+      "last_run": "2026-12-16T07:31:06Z",
+      "duration": "20s",
+      "run_url": "https://github.com/Maady012/MaddyFusion/actions/runs/49744457768",
+      "error": "Ping MaddyFusion Service: Send Warmup HTTP Request"
     },
     {
       "name": "maddytvboom",
@@ -57,9 +57,9 @@
       "status": "passing",
       "workflow": "Auto Update Maddy TV Boom Playlist",
       "event": "schedule",
-      "last_run": "2026-12-15T15:12:33Z",
-      "duration": "2m 12s",
-      "run_url": "https://github.com/Maady012/maddytvboom/actions/runs/49572771382",
+      "last_run": "2026-12-16T08:17:55Z",
+      "duration": "2m 33s",
+      "run_url": "https://github.com/Maady012/maddytvboom/actions/runs/49751836464",
       "error": null
     },
     {
@@ -81,9 +81,9 @@
       "status": "running",
       "workflow": "1TamilMV Live Notifier",
       "event": "schedule",
-      "last_run": "2026-12-15T19:00:26Z",
+      "last_run": "2026-12-16T09:09:14Z",
       "duration": null,
-      "run_url": "https://github.com/Maady012/tamilmv-bot/actions/runs/49621834608",
+      "run_url": "https://github.com/Maady012/tamilmv-bot/actions/runs/49760653831",
       "error": null
     },
     {

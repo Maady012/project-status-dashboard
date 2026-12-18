@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T23:29:15.292774+00:00",
+  "generated_at": "2026-12-18T02:40:28.088405+00:00",
   "owner": "Maady012",
   "projects": [
     {
@@ -8,23 +8,23 @@
       "repo_url": "https://github.com/Maady012/kick-nuvio-addon",
       "status": "failing",
       "workflow": "Sync Kick VODs to YouTube",
-      "event": "workflow_dispatch",
-      "last_run": "2026-12-17T16:03:54Z",
-      "duration": "30s",
-      "run_url": "https://github.com/Maady012/kick-nuvio-addon/actions/runs/50095855767",
+      "event": "schedule",
+      "last_run": "2026-12-18T00:51:11Z",
+      "duration": "13s",
+      "run_url": "https://github.com/Maady012/kick-nuvio-addon/actions/runs/50196068396",
       "error": "Sync Kick VODs: Setup Python"
     },
     {
       "name": "nuvio-catalog-addon",
       "category": "Streaming & Media",
       "repo_url": "https://github.com/Maady012/nuvio-catalog-addon",
-      "status": "failing",
-      "workflow": "OTT Release Calendar Monitor",
+      "status": "passing",
+      "workflow": "Keep Render Awake",
       "event": "schedule",
-      "last_run": "2026-12-17T21:51:47Z",
-      "duration": "14s",
-      "run_url": "https://github.com/Maady012/nuvio-catalog-addon/actions/runs/50166319694",
-      "error": "ott-monitor: Monitor & Sync OTT Releases"
+      "last_run": "2026-12-17T23:56:44Z",
+      "duration": "40s",
+      "run_url": "https://github.com/Maady012/nuvio-catalog-addon/actions/runs/50187771160",
+      "error": null
     },
     {
       "name": "torrentx-nuvio-addon",
@@ -42,13 +42,13 @@
       "name": "MaddyFusion",
       "category": "Streaming & Media",
       "repo_url": "https://github.com/Maady012/MaddyFusion",
-      "status": "failing",
+      "status": "passing",
       "workflow": "Keep-Alive Ping (Zero Cold Starts)",
       "event": "schedule",
-      "last_run": "2026-12-17T22:28:32Z",
-      "duration": "36s",
-      "run_url": "https://github.com/Maady012/MaddyFusion/actions/runs/50173115256",
-      "error": "Ping MaddyFusion Service: Send Warmup HTTP Request"
+      "last_run": "2026-12-18T01:39:45Z",
+      "duration": "37s",
+      "run_url": "https://github.com/Maady012/MaddyFusion/actions/runs/50203012216",
+      "error": null
     },
     {
       "name": "maddytvboom",

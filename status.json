@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T06:00:18.760692+00:00",
+  "generated_at": "2026-12-20T12:26:59.336955+00:00",
   "owner": "Maady012",
   "projects": [
     {
@@ -18,13 +18,13 @@
       "name": "nuvio-catalog-addon",
       "category": "Streaming & Media",
       "repo_url": "https://github.com/Maady012/nuvio-catalog-addon",
-      "status": "passing",
-      "workflow": "Keep Render Awake",
+      "status": "failing",
+      "workflow": "OTT Release Calendar Monitor",
       "event": "schedule",
-      "last_run": "2026-12-20T05:44:06Z",
-      "duration": "24s",
-      "run_url": "https://github.com/Maady012/nuvio-catalog-addon/actions/runs/50587425952",
-      "error": null
+      "last_run": "2026-12-20T11:44:56Z",
+      "duration": "14s",
+      "run_url": "https://github.com/Maady012/nuvio-catalog-addon/actions/runs/50620795281",
+      "error": "ott-monitor: Monitor & Sync OTT Releases"
     },
     {
       "name": "torrentx-nuvio-addon",
@@ -45,9 +45,9 @@
       "status": "passing",
       "workflow": "Sync Tamil Catalogs & Posters",
       "event": "schedule",
-      "last_run": "2026-12-20T04:32:48Z",
-      "duration": "3m 24s",
-      "run_url": "https://github.com/Maady012/MaddyFusion/actions/runs/50581294665",
+      "last_run": "2026-12-20T11:53:29Z",
+      "duration": "2m 59s",
+      "run_url": "https://github.com/Maady012/MaddyFusion/actions/runs/50621619301",
       "error": null
     },
     {
@@ -57,9 +57,9 @@
       "status": "passing",
       "workflow": "Auto Update Maddy TV Boom Playlist",
       "event": "schedule",
-      "last_run": "2026-12-20T03:07:41Z",
-      "duration": "3m 10s",
-      "run_url": "https://github.com/Maady012/maddytvboom/actions/runs/50573910976",
+      "last_run": "2026-12-20T11:27:37Z",
+      "duration": "2m 57s",
+      "run_url": "https://github.com/Maady012/maddytvboom/actions/runs/50619137413",
       "error": null
     },
     {
@@ -81,9 +81,9 @@
       "status": "running",
       "workflow": "1TamilMV Live Notifier",
       "event": "schedule",
-      "last_run": "2026-12-20T04:19:24Z",
+      "last_run": "2026-12-20T10:39:10Z",
       "duration": null,
-      "run_url": "https://github.com/Maady012/tamilmv-bot/actions/runs/50580129821",
+      "run_url": "https://github.com/Maady012/tamilmv-bot/actions/runs/50614469017",
       "error": null
     },
     {

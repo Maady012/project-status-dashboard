@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T21:37:04.317081+00:00",
+  "generated_at": "2026-12-25T01:54:18.454644+00:00",
   "owner": "Maady012",
   "projects": [
     {
@@ -9,9 +9,9 @@
       "status": "passing",
       "workflow": "Sync Kick VODs to YouTube",
       "event": "schedule",
-      "last_run": "2026-12-24T01:37:11Z",
-      "duration": "29m 36s",
-      "run_url": "https://github.com/Maady012/kick-nuvio-addon/actions/runs/51484014722",
+      "last_run": "2026-12-25T01:29:35Z",
+      "duration": "14m 58s",
+      "run_url": "https://github.com/Maady012/kick-nuvio-addon/actions/runs/51702025847",
       "error": null
     },
     {
@@ -21,9 +21,9 @@
       "status": "passing",
       "workflow": "Keep Render Awake",
       "event": "schedule",
-      "last_run": "2026-12-24T19:45:38Z",
-      "duration": "44s",
-      "run_url": "https://github.com/Maady012/nuvio-catalog-addon/actions/runs/51655457409",
+      "last_run": "2026-12-24T23:47:50Z",
+      "duration": "28s",
+      "run_url": "https://github.com/Maady012/nuvio-catalog-addon/actions/runs/51688886297",
       "error": null
     },
     {
@@ -45,9 +45,9 @@
       "status": "failing",
       "workflow": "Keep-Alive Ping (Zero Cold Starts)",
       "event": "schedule",
-      "last_run": "2026-12-24T20:59:37Z",
-      "duration": "25s",
-      "run_url": "https://github.com/Maady012/MaddyFusion/actions/runs/51666013532",
+      "last_run": "2026-12-25T01:12:35Z",
+      "duration": "24s",
+      "run_url": "https://github.com/Maady012/MaddyFusion/actions/runs/51699816205",
       "error": "Ping MaddyFusion Service: Send Warmup HTTP Request"
     },
     {
@@ -57,9 +57,9 @@
       "status": "passing",
       "workflow": "Auto Update Maddy TV Boom Playlist",
       "event": "schedule",
-      "last_run": "2026-12-24T18:09:35Z",
-      "duration": "2m 48s",
-      "run_url": "https://github.com/Maady012/maddytvboom/actions/runs/51640970503",
+      "last_run": "2026-12-25T00:59:53Z",
+      "duration": "2m 40s",
+      "run_url": "https://github.com/Maady012/maddytvboom/actions/runs/51698149707",
       "error": null
     },
     {
@@ -81,9 +81,9 @@
       "status": "running",
       "workflow": "1TamilMV Live Notifier",
       "event": "schedule",
-      "last_run": "2026-12-24T17:06:13Z",
+      "last_run": "2026-12-24T23:58:47Z",
       "duration": null,
-      "run_url": "https://github.com/Maady012/tamilmv-bot/actions/runs/51630990072",
+      "run_url": "https://github.com/Maady012/tamilmv-bot/actions/runs/51690234339",
       "error": null
     },
     {

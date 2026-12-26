@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T14:48:45.834995+00:00",
+  "generated_at": "2026-12-26T19:21:02.031052+00:00",
   "owner": "Maady012",
   "projects": [
     {
@@ -18,13 +18,13 @@
       "name": "nuvio-catalog-addon",
       "category": "Streaming & Media",
       "repo_url": "https://github.com/Maady012/nuvio-catalog-addon",
-      "status": "failing",
-      "workflow": "OTT Release Calendar Monitor",
+      "status": "passing",
+      "workflow": "Daily TMDB Sync",
       "event": "schedule",
-      "last_run": "2026-12-26T12:35:43Z",
-      "duration": "13s",
-      "run_url": "https://github.com/Maady012/nuvio-catalog-addon/actions/runs/51948576008",
-      "error": "ott-monitor: Monitor & Sync OTT Releases"
+      "last_run": "2026-12-26T17:32:05Z",
+      "duration": "36s",
+      "run_url": "https://github.com/Maady012/nuvio-catalog-addon/actions/runs/51983076508",
+      "error": null
     },
     {
       "name": "torrentx-nuvio-addon",
@@ -45,9 +45,9 @@
       "status": "passing",
       "workflow": "Keep-Alive Ping (Zero Cold Starts)",
       "event": "schedule",
-      "last_run": "2026-12-26T13:40:52Z",
-      "duration": "10s",
-      "run_url": "https://github.com/Maady012/MaddyFusion/actions/runs/51955827683",
+      "last_run": "2026-12-26T18:27:20Z",
+      "duration": "9s",
+      "run_url": "https://github.com/Maady012/MaddyFusion/actions/runs/51989789425",
       "error": null
     },
     {
@@ -57,9 +57,9 @@
       "status": "passing",
       "workflow": "Auto Update Maddy TV Boom Playlist",
       "event": "schedule",
-      "last_run": "2026-12-26T09:18:14Z",
-      "duration": "2m 43s",
-      "run_url": "https://github.com/Maady012/maddytvboom/actions/runs/51927166146",
+      "last_run": "2026-12-26T17:12:09Z",
+      "duration": "2m 42s",
+      "run_url": "https://github.com/Maady012/maddytvboom/actions/runs/51980680922",
       "error": null
     },
     {
@@ -78,12 +78,12 @@
       "name": "tamilmv-bot",
       "category": "Bots",
       "repo_url": "https://github.com/Maady012/tamilmv-bot",
-      "status": "passing",
+      "status": "running",
       "workflow": "1TamilMV Live Notifier",
       "event": "schedule",
-      "last_run": "2026-12-26T05:13:25Z",
-      "duration": "5h 30m",
-      "run_url": "https://github.com/Maady012/tamilmv-bot/actions/runs/51901461904",
+      "last_run": "2026-12-26T16:06:08Z",
+      "duration": null,
+      "run_url": "https://github.com/Maady012/tamilmv-bot/actions/runs/51972677224",
       "error": null
     },
     {

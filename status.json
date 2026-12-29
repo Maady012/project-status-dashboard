@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T02:34:36.631714+00:00",
+  "generated_at": "2026-12-29T10:04:51.818109+00:00",
   "owner": "Maady012",
   "projects": [
     {
@@ -9,22 +9,22 @@
       "status": "passing",
       "workflow": "Sync Kick VODs to YouTube",
       "event": "schedule",
-      "last_run": "2026-12-28T01:25:49Z",
-      "duration": "20m 45s",
-      "run_url": "https://github.com/Maady012/kick-nuvio-addon/actions/runs/52202165061",
+      "last_run": "2026-12-29T03:48:55Z",
+      "duration": "32s",
+      "run_url": "https://github.com/Maady012/kick-nuvio-addon/actions/runs/52443855447",
       "error": null
     },
     {
       "name": "nuvio-catalog-addon",
       "category": "Streaming & Media",
       "repo_url": "https://github.com/Maady012/nuvio-catalog-addon",
-      "status": "failing",
-      "workflow": "OTT Release Calendar Monitor",
+      "status": "passing",
+      "workflow": "Daily TMDB Sync",
       "event": "schedule",
-      "last_run": "2026-12-29T01:33:03Z",
-      "duration": "15s",
-      "run_url": "https://github.com/Maady012/nuvio-catalog-addon/actions/runs/52425978192",
-      "error": "ott-monitor: Monitor & Sync OTT Releases"
+      "last_run": "2026-12-29T06:40:07Z",
+      "duration": "34s",
+      "run_url": "https://github.com/Maady012/nuvio-catalog-addon/actions/runs/52466220130",
+      "error": null
     },
     {
       "name": "torrentx-nuvio-addon",
@@ -43,12 +43,12 @@
       "category": "Streaming & Media",
       "repo_url": "https://github.com/Maady012/MaddyFusion",
       "status": "failing",
-      "workflow": "Sync Tamil Catalogs & Posters",
+      "workflow": "Keep-Alive Ping (Zero Cold Starts)",
       "event": "schedule",
-      "last_run": "2026-12-29T01:40:08Z",
-      "duration": "14s",
-      "run_url": "https://github.com/Maady012/MaddyFusion/actions/runs/52426904541",
-      "error": "Sync Metadata Feeds: Run Catalog & Poster Synchronizer"
+      "last_run": "2026-12-29T03:34:57Z",
+      "duration": "25s",
+      "run_url": "https://github.com/Maady012/MaddyFusion/actions/runs/52442074421",
+      "error": "Ping MaddyFusion Service: Send Warmup HTTP Request"
     },
     {
       "name": "maddytvboom",
@@ -57,9 +57,9 @@
       "status": "passing",
       "workflow": "Auto Update Maddy TV Boom Playlist",
       "event": "schedule",
-      "last_run": "2026-12-28T21:52:24Z",
-      "duration": "2m 45s",
-      "run_url": "https://github.com/Maady012/maddytvboom/actions/runs/52393323983",
+      "last_run": "2026-12-29T05:30:53Z",
+      "duration": "2m 55s",
+      "run_url": "https://github.com/Maady012/maddytvboom/actions/runs/52457007764",
       "error": null
     },
     {
@@ -78,12 +78,12 @@
       "name": "tamilmv-bot",
       "category": "Bots",
       "repo_url": "https://github.com/Maady012/tamilmv-bot",
-      "status": "passing",
+      "status": "running",
       "workflow": "1TamilMV Live Notifier",
       "event": "schedule",
-      "last_run": "2026-12-28T20:40:33Z",
-      "duration": "5h 30m",
-      "run_url": "https://github.com/Maady012/tamilmv-bot/actions/runs/52381236900",
+      "last_run": "2026-12-29T06:33:07Z",
+      "duration": null,
+      "run_url": "https://github.com/Maady012/tamilmv-bot/actions/runs/52465268435",
       "error": null
     },
     {
